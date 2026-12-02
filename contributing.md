@@ -196,7 +196,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Stardew Valley · Updated 2026-11-30 · Shared under the MIT License*
+*Stardew Valley · Updated 2026-12-02 · Shared under the MIT License*
 
 
-Updated 2026-11-30.
+Updated 2026-12-02.
